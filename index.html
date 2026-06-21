@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>King of Purvanchal Trivia - Test Your Guts!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="quiz-container">
+        <!-- Header Section matching your Channel Theme -->
+        <header>
+            <div class="logo-area">
+                <span class="crown">👑</span>
+                <h1>King of Purvanchal</h1>
+                <p class="subtitle">Welcome to the Tripathi Empire Quiz</p>
+            </div>
+        </header>
+
+        <!-- TOP AD PLACEMENT (Earn Money Here) -->
+        <div class="ad-space top-ad">
+            <!-- [Yahan Aapka Ad Code Aayega - Banner Ad] -->
+            <p class="ad-label">Sponsored Advertisement</p>
+            <div class="mock-ad">Ad Placement (728x90)</div>
+        </div>
+
+        <!-- Main Quiz Box -->
+        <main id="quiz-box">
+            <div class="quiz-progress">
+                <span id="question-number">Question 1 of 5</span>
+                <div class="progress-bar"><div id="progress-fill"></div></div>
+            </div>
+
+            <div class="question-section">
+                <h2 id="question-text">Loading dangerous question...</h2>
+            </div>
+
+            <div class="options-section" id="options-container">
+                <!-- JavaScript automatically will inject options here -->
+            </div>
+
+            <button id="next-btn" class="hidden-btn">Next Question ➡️</button>
+        </main>
+
+        <!-- Result Box (Initially Hidden) -->
+        <div id="result-box" class="hidden">
+            <span class="result-icon">👑</span>
+            <h2>Aapka Purvanchal Status!</h2>
+            <p id="result-text"></p>
+            <button onclick="location.reload()" class="restart-btn">Try Again 🔄</button>
+        </div>
+
+        <!-- BOTTOM AD PLACEMENT (Double Revenue) -->
+        <div class="ad-space bottom-ad">
+            <!-- [Yahan Dusra Ad Code Aayega] -->
+            <p class="ad-label">Sponsored Advertisement</p>
+            <div class="mock-ad">Ad Placement (Responsive)</div>
+        </div>
+
+        <footer>
+            <p>Created for the fans of @TheKaleenBhaiya &copy; 2026</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
